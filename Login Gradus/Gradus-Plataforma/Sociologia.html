@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sociologia</title>
+    <style>
+        :root {
+            --bg-color: #FAF6F0; /* Um bege clarinho, orgânico e confortável para leitura */
+            --primary-color: #A64B2A; /* Laranja-terracota focado em Ciências Humanas */
+            --text-color: #2D2522;
+            --card-bg: #ffffff;
+            --divider-color: #E6DCD3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            padding: 60px 20px 20px 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* Seções de cada Bimestre (Telas) */
+        .bimestre-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .bimestre-title {
+            color: #000000;
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        /* Bloco de Conteúdo (Tema + Vídeo) */
+        .content-block {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(166, 75, 42, 0.04);
+            padding: 30px;
+            margin-bottom: 45px;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .content-block p {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Container para deixar os vídeos responsivos na tela */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding-top: 56.25%; /* Proporção 16:9 */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Linha divisória customizada entre os bimestres */
+        .section-divider {
+            border: none;
+            height: 1px;
+            max-width: 60%;
+            margin: 40px auto;
+            background: linear-gradient(to right, transparent, var(--divider-color), transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sociologia</h1>
+    </header>
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Sociologia 1° Bimestre - Temas:</h2>
+        
+        <div class="content-block">
+            <p>O que é Sociologia e o Olhar Sociológico</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/gKcrh7SYvA4?si=mGOQ4pGsVkO5npul" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Émile Durkheim: Fato Social e Coesão</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/2zwXhDCuJgs?si=nZdES8AnOeQRmd9t" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Max Weber: Ação Social e Tipos de Dominação</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/cvis2gsQr5o?si=9fDHSUcRJzM-yj9x" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Karl Marx: Materialismo Histórico e Luta de Classes</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/mZbgdo2JQho?si=n95wbrsAS-JweP1S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Sociologia 2° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Cultura, Etnocentrismo e Relativismo Cultural</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/bEn3wxhvVHc?si=GjXcrDGkvYltQrL0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Indústria Cultural e a Escola de Frankfurt</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/3jLpR344d0A?si=QwPo7CPPT2lLePAN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Socialização Humana e Instituições Sociais</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/X-vLIpcF9Pw?si=nPSDlKXHHYbP3Tuq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Identidade e Diversidade Cultural no Brasil</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/EeyTnQRMmWE?si=W4Kadj5MonoSbfiQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Sociologia 3° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Cidadania e os Três Direitos (Civis, Políticos e Sociais)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/-OR1JCKUoaI?si=1SsKW4wTJx2g0vhh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Desigualdade Social e Estratificação</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/zHMUzQhv9fM?si=aG9zITZ5hqXpoxLi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Movimentos Sociais e a Luta por Direitos</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/4Lt-v2NCkL8?si=6e-mQzb3zK469Dke" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+           <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/zuu5i6ncfI0?si=Bs9wwKUYd5yHacYC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Poder, Estado e Política</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/UI67v44GQ6A?si=ICWRXP7JOe-7jtmo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Sociologia 4° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>O Mundo do Trabalho: Taylorismo, Fordismo e Toyotismo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/KnFFuigxW8g?si=Nt7TAMxiUbHb6_Tl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Globalização e as Novas Relações de Trabalho (Precarização)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/wANY2kXQhR8?si=Q0yl_2hJiS_1xN_A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+          <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/h5WjNMGztvE?si=VSXU-AdWcHH7BjBP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Democracia, Direitos Humanos e Minorias</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/sJXV-9zOI9w?si=7v12vP88lFbfbAN1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+         <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/DmI6oV_C5V0?si=0jCf-ENRDH1X4V3J" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+        
+    </section>
+
+</body>
+</html>

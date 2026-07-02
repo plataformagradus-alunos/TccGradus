@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática</title>
+    <style>
+        :root {
+            --bg-color: #F0F4F8; /* Cinza azulado bem limpo e moderno */
+            --primary-color: #0F4C81; /* Azul tecnológico/exatas */
+            --text-color: #1A202C;
+            --card-bg: #ffffff;
+            --divider-color: #CBD5E0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            padding: 60px 20px 20px 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* Seções de cada Bimestre (Telas) */
+        .bimestre-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .bimestre-title {
+            color: #000000;
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        /* Bloco de Conteúdo (Tema + Vídeo) */
+        .content-block {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+            padding: 30px;
+            margin-bottom: 45px;
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .content-block p {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Container para deixar os vídeos responsivos na tela */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding-top: 56.25%; /* Proporção 16:9 */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Linha divisória customizada entre os bimestres */
+        .section-divider {
+            border: none;
+            height: 1px;
+            max-width: 60%;
+            margin: 40px auto;
+            background: linear-gradient(to right, transparent, var(--divider-color), transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Matemática</h1>
+    </header>
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Matemática 1° Bimestre - Temas:</h2>
+        
+        <div class="content-block">
+            <p>Conjuntos Numéricos e Intervalos</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/s5Xv1SIQnQE?si=bl4OoJDixBSNE_uv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/91bHG8BD2Tg?si=N0DJ1B8LuZ-trkjq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+    
+
+        <div class="content-block">
+            <p>Função Afim (1° Grau)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/4q2N2HzSivA?si=cgkGQ3GktLmys1w5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Função Quadrática (2° Grau)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ZpW9Xb5iyt4?si=jpDkmmT97n9hcRvG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Razão, Proporção e Regra de Três</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Kf_YzZ0CnIs?si=isff0yWMmTrlnbbG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+
+        <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/CQFFaa9fmS0?si=9HFBCEIgKYEGZoMJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Matemática 2° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Função Exponencial</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/zU2nPaGyauc?si=3ShMqivLbN6f29w8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Logaritmos: Conceitos e Propriedades</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/F9HqPwFd_jM?si=iztO9GfeNqkVvIFp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Progressão Aritmética (PA)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/BWwQa8c22Pw?si=ffJyYw24ltTMQr7b" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Progressão Geométrica (PG)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/6h0NUyJHVC0?si=qM9MKb6DVh8cchfq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Matemática 3° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Geometria Plana: Áreas e Perímetros</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/P_oB6jR8LiQ?si=qYxN4J437Kf2r_mA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Trigonometria no Triângulo Retângulo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/C7NrVLmEYcs?si=eT4NYeiI3e8VKYw5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Geometria Espacial: Prismas e Cilindros</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/sFWBwWg2szE?si=VRPWBxfDehRN2r64" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+          <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Bz1lw74k4XI?si=KBHrHHsI0YCeiRN0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Geometria Analítica: Ponto e Reta</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/lHqTFWNBtmQ?si=Rtah_0zAr9e6ubX3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Matemática 4° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Análise Combinatória: Princípio Fundamental, Arranjo e Combinação</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/_8mZOSXCRp8?si=2KnY5lHE9S2r-HtM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Probabilidade Básica</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/AZH67sWDW5w?si=W_jeNSeNhM4Y2i73" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Estatística: Média, Mediana e Moda</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/2KjlM-5FVqA?si=bYL6eVrwCNFf1FRz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Matrizes e Sistemas Lineares</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/lZ9onrdpusA?si=PSUu-mUzI33fEypo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

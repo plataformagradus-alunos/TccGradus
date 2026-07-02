@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Física</title>
+    <style>
+        :root {
+            --bg-color: #F8FAFC; /* Fundo cinza-claro limpo e minimalista */
+            --primary-color: #0F172A; /* Azul escuro espacial profundo */
+            --text-color: #334155;
+            --card-bg: #ffffff;
+            --divider-color: #E2E8F0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            padding: 60px 20px 20px 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* Seções de cada Bimestre (Telas) */
+        .bimestre-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .bimestre-title {
+            color: #000000;
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        /* Bloco de Conteúdo (Tema + Vídeo) */
+        .content-block {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.03);
+            padding: 30px;
+            margin-bottom: 45px;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .content-block p {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Container para deixar os vídeos responsivos na tela */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding-top: 56.25%; /* Proporção 16:9 */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Linha divisória customizada entre os bimestres */
+        .section-divider {
+            border: none;
+            height: 1px;
+            max-width: 60%;
+            margin: 40px auto;
+            background: linear-gradient(to right, transparent, var(--divider-color), transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Física</h1>
+    </header>
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Física 1° Bimestre - Temas:</h2>
+        
+        <div class="content-block">
+            <p>Introdução à Cinemática: Referencial, Posição e Deslocamento</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Os5Bieh5vnw?si=EevMrS_6Tfj0Egeq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Movimento Uniforme (MU) e Movimento Uniformemente Variado (MUV)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/yJL7tU1ljpg?si=9K-IpjYX1rN_mxKH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+            <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/C93tQjswQgU?si=SEMFaJkmtwSrJKUu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+        </div>
+
+        <div class="content-block">
+            <p>Queda Livre e Lançamento Vertical</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/a1uzOCYIfKk?si=3FNIoKXOdKv4lW-B" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Movimento Circular Uniforme (MCU)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/JPnfKlcefvc?si=050wjSij0OA52nWL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Física 2° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>As Três Leis de Newton e suas Aplicações</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/W9fnE9NdFzo?si=fTwvkspQcPAXisIm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Forças Especiais: Peso, Normal, Tração e Atrito</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/eiOw1fmwx5g?si=Vw8LmJ2EKM1yOMDK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Trabalho de uma Força e Potência Mecânica</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/objIr0eQIWQ?si=SCM0XwbER99r4lEA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Energia Mecânica (Cinética e Potencial) e sua Conservação</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/CQFnmOIuxi8?si=gnGBzKPB8bVasCdE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Física 3° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Termometria: Escalas de Temperatura e Dilatação Térmica</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/k55FRnyARg0?si=SWJRUbPidIN4MvZC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Calorimetria: Calor Sensível, Calor Latente e Trocas de Calor</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/LjHKDrrJeiE?si=VgYoi1XGDj26chbs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Óptica Geométrica: Reflexão da Luz e Espelhos Planos e Esféricos</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/KPykPLP7osA?si=kP2j8_R3hwJ7eRH-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Ondulatória: Características das Ondas e Equação Fundamental</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/jx44j8QFq4E?si=4KCGwQm92B-nctzG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Hz8pVO7fUW0?si=2bU3dQT7uJQwFEXC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Física 4° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Eletrostática: Carga Elétrica, Lei de Coulomb e Campo Elétrico</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/UvwO_c4vmKU?si=PUyD-wH1uY1n0a2p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Eletrodinâmica: Corrente Elétrica e Leis de Ohm</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/jAl-EaUwKnc?si=1TbvqUBg_SUSkgRT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Circuitos Elétricos: Associação de Resistores (Série e Paralelo)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ABSFFsxQSxg?si=kPna1cbFOFjNfJG9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Introdução ao Magnetismo e Eletromagnetismo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/DOHUL_ddpNM?si=vcJPX02YhRHOaZyi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+ <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/dKEo3Ru1qls?si=S8-3wmES7z1g9OlJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+
+    </section>
+
+</body>
+</html>
+

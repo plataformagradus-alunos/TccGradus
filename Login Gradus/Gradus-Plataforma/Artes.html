@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artes</title>
+    <style>
+        :root {
+            --bg-color: #FBF9F6; /* Fundo off-white de galeria de arte */
+            --primary-color: #1A30D9; /* Azul-royal artístico e vibrante */
+            --text-color: #111111;
+            --card-bg: #ffffff;
+            --divider-color: #E5E0DA;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            padding: 60px 20px 20px 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* Seções de cada Bimestre (Telas) */
+        .bimestre-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .bimestre-title {
+            color: #000000;
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        /* Bloco de Conteúdo (Tema + Vídeo) */
+        .content-block {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(26, 48, 217, 0.03);
+            padding: 30px;
+            margin-bottom: 45px;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .content-block p {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Container para deixar os vídeos responsivos na tela */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding-top: 56.25%; /* Proporção 16:9 */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Linha divisória customizada entre os bimestres */
+        .section-divider {
+            border: none;
+            height: 1px;
+            max-width: 60%;
+            margin: 40px auto;
+            background: linear-gradient(to right, transparent, var(--divider-color), transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Artes</h1>
+    </header>
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Artes 1° Bimestre - Temas:</h2>
+        
+        <div class="content-block">
+            <p>O que é Arte? Elementos Visuais e Sintaxe da Linguagem Visual</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/XwzJyFxtss4?si=1HpcRIsKjnvxINcX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Arte na Pré-História e Antiguidade (Egito e Grécia Clássica)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/0G5FVlvzHCg?si=n1vojo5WEhLX7xZM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>O Renascimento Italiano e a Perspectiva Geométrica</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/hYTQ7VnQ5lU?si=FBqnoK3YDVMwNV1s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>A Expressividade do Barroco e do Rococó</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/4szC4k7GFtY?si=2h15xgYwK6AOZA_S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Artes 2° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>A Missão Artística Francesa e o Neoclassicismo no Brasil</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/Lwev57Is-zU?si=q5ZQH91o9SFmy31c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Impressionismo e Pós-Impressionismo (A Revolução da Luz e Cor)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/z1w34u6Wr7c?si=XAoaAOw_B__KMlW_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Vanguardas Europeias I: Cubismo, Fauvismo e Futurismo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/vzLDCH7u2wo?si=w8KdBLuM8HK-Xz5_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Vanguardas Europeias II: Dadaísmo, Surrealismo e Expressionismo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/vzLDCH7u2wo?si=8EAv6fBjrb1TksFn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Artes 3° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Modernismo no Brasil e a Semana de Arte Moderna de 1922</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/WSoTmWM-wTk?si=tRXvq872Q7FksZga" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>A Antropofagia</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ju-8NN8wDpQ?si=YNwZvEtCPxk7Maup" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Elementos Históricos do Teatro e do Drama</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/WwtKSpK_Rrk?si=6YnZvh7pSu22UKZD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>A Linguagem Musical: Ritmo, Melodia, Timbre e Harmonia</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/mKSymJVMi7k?si=EzeZ25CO41G42D84" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Artes 4° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Arte Contemporânea: Instalações, Performance e Happenings</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/pqYHSD8e-U8?si=EzAvOq-LpNMTRUzj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Pop Art e a Crítica à Sociedade de Consumo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/_9YmPFpWl4k?si=qqUZpTjgC6wH47I8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Arte Urbana, Graffiti e a Cultura Hip Hop</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/gwMyoYEev5o?si=umrMeQVk7X1XBABX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Arte Digital, Fotografia e o Impacto das Novas Mídias</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/OImSJkjcns0?si=36_qqRu5ENC0LSp7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literatura</title>
+    <style>
+        :root {
+            --bg-color: #F8F6F2; /* Tom de papel antigo/marfim, super confortável para leitura */
+            --primary-color: #1A2E40; /* Azul colonial/clássico literário */
+            --text-color: #2D2A26;
+            --card-bg: #ffffff;
+            --divider-color: #E0D9CE;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            padding: 60px 20px 20px 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 3.5rem;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* Seções de cada Bimestre (Telas) */
+        .bimestre-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .bimestre-title {
+            color: #000000;
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        /* Bloco de Conteúdo (Tema + Vídeo) */
+        .content-block {
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(26, 46, 64, 0.04);
+            padding: 30px;
+            margin-bottom: 45px;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .content-block p {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* Container para deixar os vídeos responsivos na tela */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding-top: 56.25%; /* Proporção 16:9 */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Linha divisória customizada entre os bimestres */
+        .section-divider {
+            border: none;
+            height: 1px;
+            max-width: 60%;
+            margin: 40px auto;
+            background: linear-gradient(to right, transparent, var(--divider-color), transparent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Literatura</h1>
+    </header>
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Literatura 1° Bimestre - Temas:</h2>
+        
+        <div class="content-block">
+            <p>O que é Literatura? (A Arte da Palavra e Função Estética)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/VCge8etHl50?si=n5qerLzqVLbf-oIl&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Trovadorismo e Humanismo (As Origens da Língua)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/N8aCwmWgVyA?si=n3rJyKb7TVfzUwWH&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/TaiiIil8-Ow?si=1M-v_yiwIMNnemy5&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Quinhentismo e a Literatura de Informação no Brasil</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/q09ql2YuS84?si=Yvbon_-ouexXFBoZ&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Barroco e o Cultismo/Conceptismo (Gregório de Matos e Padre Antônio Vieira)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/gOqnIcF1ad8?si=CugEL_uifWiNITXC&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Literatura 2° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Arcadismo e o Contexto da Inconfidência Mineira</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/9jrJGqYkMNA?si=nFJVPe9s5AC38PJN&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Romantismo no Brasil: 1ª Geração (Indianista e Nacionalista)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/-c7jtj8Rn6M?si=ZjFVi9jfdL7dV-Fd&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Romantismo: 2ª Geração (Ultrarromantismo/Mal do Século) e 3ª Geração (Condoreira)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/qOzGwtw0SRE?si=XrEV9kyyRdiFXxfs&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Realismo e a Genialidade de Machado de Assis</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/7D2az2svPuQ?si=ZqpJu_m39r7bx5ZB&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Literatura 3° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Naturalismo (Aluísio Azevedo e O Cortiço) versus Parnasianismo</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ssYZfzUGTKk?si=IxEH77JXhDWvGOHf&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/nEPUmtXUL4k?si=fcN-_0Phvk_sPkrj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Simbolismo e o Mistério da Poesia</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/CgtTN5kNhZE?si=GFxwLzoQQVbHJJ9v" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Pré-Modernismo (Euclides da Cunha, Lima Barreto e Monteiro Lobato)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/iJjIINOSzhc?si=9fZASi4jupmK0_j-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>A Semana de Arte Moderna de 1922 (A Ruptura Comercial)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/02n2j7vRMuE?si=W4z9rQOjLaZda40W" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section class="bimestre-section">
+        <h2 class="bimestre-title">Literatura 4° Bimestre - Temas:</h2>
+
+        <div class="content-block">
+            <p>Modernismo: 1ª Geração (Fase Heroica e Nacionalista)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/hS2i1uuYZds?si=U46kBZkvvqd9nhBQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Modernismo: 2ª Geração (A Geração de 30 - Romance Regionalista e Poesia)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/YlqUollEjyo?si=rifg8aWvu0-bNAFj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Modernismo: 3ª Geração (Geração de 45 - Clarice Lispector e Guimarães Rosa)</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/bQiS0HlnuX4?si=4TvkcbT8QE3Fl6fb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="content-block">
+            <p>Literatura Contemporânea Brasileira e Tendências Atuais</p>
+            <div class="video-wrapper">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/h3b1hCX2puI?si=9W4F4nlR2xhJVS-q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

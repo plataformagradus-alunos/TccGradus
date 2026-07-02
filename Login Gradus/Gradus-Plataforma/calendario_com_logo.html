@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Escolar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #F5FAFB;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(90deg, #B2DAE6, #9FD3E0);
+            color: #2F4F57;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .calendar {
+            background: #FFFFFF;
+            border: 1px solid #B1B2B1;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 10px #0002;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+        }
+
+        .cell,
+        .head {
+            padding: 12px;
+            text-align: center;
+        }
+
+        .head {
+            font-weight: bold;
+            background: #D8D9D8;
+        }
+
+        .cell {
+            background: #EEF8FB;
+            border-radius: 8px;
+            cursor: pointer;
+            min-height: 60px;
+        }
+
+        .today {
+            background: #B2DAE6;
+            color: #2F4F57;
+        }
+
+        .sidebar {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #0002;
+        }
+
+        input,
+        select,
+        textarea,
+        button {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            background: #B2DAE6;
+            color: #2F4F57;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .event {
+            background: #EEF8FB;
+            border-left: 4px solid #B2DAE6;
+            padding: 6px;
+            border-radius: 6px;
+            margin: 6px 0;
+        }
+
+        .logo {
+            width: 140px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #fff;
+            border-radius: 8px;
+        }
+
+        .logo img {
+            width: 150%;
+            height: 150%;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;">
+
+            <div class="logo">
+                <img src="gradus.png.png" alt="Logo Gradus">
+            </div>
+
+            <h1>📅 Agenda Escolar</h1>
+
+            <button onclick="window.location.href='index.html'"
+                style="width:auto;padding:10px 18px;">
+                Início
+            </button>
+
+        </div>
+    </header>
+
+    <div class="container">
+
+        <div class="calendar">
+
+            <div class="controls">
+                <button onclick="changeMonth(-1)">◀</button>
+
+                <h2 id="month"></h2>
+
+                <button onclick="changeMonth(1)">▶</button>
+            </div>
+
+            <div class="grid" id="grid"></div>
+
+        </div>
+
+        <div class="sidebar">
+
+            <h3 id="selectedTitle">Selecione um dia</h3>
+
+            <input id="title" placeholder="Título">
+
+            <input id="time" type="time">
+
+            <select id="cat">
+                <option>Aula</option>
+                <option>Prova</option>
+                <option>Trabalho</option>
+                <option>Evento</option>
+                <option>Pessoal</option>
+            </select>
+
+            <textarea id="desc" placeholder="Descrição"></textarea>
+
+            <button onclick="saveEvent()">Salvar</button>
+
+            <hr>
+
+            <div id="events"></div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let now = new Date(),
+            m = now.getMonth(),
+            y = now.getFullYear(),
+            sel = "";
+
+        const months = [
+            "Janeiro",
+            "Fevereiro",
+            "Março",
+            "Abril",
+            "Maio",
+            "Junho",
+            "Julho",
+            "Agosto",
+            "Setembro",
+            "Outubro",
+            "Novembro",
+            "Dezembro"
+        ];
+
+        function draw() {
+
+            month.textContent = months[m] + " " + y;
+
+            grid.innerHTML = "";
+
+            ["Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"].forEach(d => {
+                grid.innerHTML += `<div class="head">${d}</div>`;
+            });
+
+            let first = new Date(y, m, 1);
+            let start = (first.getDay() + 6) % 7;
+            let days = new Date(y, m + 1, 0).getDate();
+
+            for (let i = 0; i < start; i++) {
+                grid.innerHTML += "<div></div>";
+            }
+
+            for (let d = 1; d <= days; d++) {
+
+                let c = document.createElement("div");
+
+                c.className = "cell";
+
+                if (
+                    d === now.getDate() &&
+                    m === now.getMonth() &&
+                    y === now.getFullYear()
+                ) {
+                    c.classList.add("today");
+                }
+
+                c.textContent = d;
+
+                c.onclick = () => selectDay(d);
+
+                grid.appendChild(c);
+            }
+        }
+
+                function changeMonth(v) {
+
+            m += v;
+
+            if (m < 0) {
+                m = 11;
+                y--;
+            }
+
+            if (m > 11) {
+                m = 0;
+                y++;
+            }
+
+            draw();
+        }
+
+        function selectDay(d) {
+
+            sel = `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+
+            selectedTitle.textContent =
+                "Agenda de " + d + "/" + (m + 1) + "/" + y;
+
+            loadEvents();
+        }
+
+        function saveEvent() {
+
+            if (!sel) {
+                alert("Selecione um dia.");
+                return;
+            }
+
+            let data = JSON.parse(
+                localStorage.getItem("agenda") || "{}"
+            );
+
+            if (!data[sel]) {
+                data[sel] = [];
+            }
+
+            data[sel].push({
+                t: title.value,
+                h: time.value,
+                c: cat.value,
+                d: desc.value
+            });
+
+            localStorage.setItem(
+                "agenda",
+                JSON.stringify(data)
+            );
+
+            title.value = "";
+            time.value = "";
+            desc.value = "";
+
+            loadEvents();
+        }
+
+        function loadEvents() {
+
+            events.innerHTML = "";
+
+            let data = JSON.parse(
+                localStorage.getItem("agenda") || "{}"
+            );
+
+            (data[sel] || []).forEach((e, i) => {
+
+                events.innerHTML += `
+                    <div class="event">
+                        <b>${e.h}</b> ${e.t}<br>
+                        <small>${e.c}</small><br>
+                        ${e.d}<br>
+
+                        <button onclick="del(${i})">
+                            Excluir
+                        </button>
+                    </div>
+                `;
+            });
+        }
+
+        function del(i) {
+
+            let data = JSON.parse(
+                localStorage.getItem("agenda") || "{}"
+            );
+
+            data[sel].splice(i, 1);
+
+            localStorage.setItem(
+                "agenda",
+                JSON.stringify(data)
+            );
+
+            loadEvents();
+        }
+
+        draw();
+
+    </script>
+
+</body>
+
+</html>

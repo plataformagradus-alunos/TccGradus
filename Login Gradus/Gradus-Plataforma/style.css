@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: auto;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+.ListMat {
+    list-style: none;
+    text-decoration: none;
+    color: #b2d9e6;
+    display: block;
+    width: 90%;
+    border-radius: 12px;
+    margin: 5px;
+    border: 2px solid #b2d9e6;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10px;
+
+}
+
+.ListMat:hover {
+    color: white;
+    background-color: #b2d9e6;
+}
+
+#listaMaterias {
+    background-color: rgb(116, 116, 116);
+    border-right: #b2d9e6;
+}
